@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+threadpoolctl
+scikit-learn
+nbformat
+nbclient
+ipykernel
